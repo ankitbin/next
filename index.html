@@ -1,0 +1,105 @@
+<!doctype html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ATC Roster</title>
+  <style>
+    :root { --crop: 16px; }            /* height of the GAS banner (adjust if needed) */
+    html, body { height: 100%; margin: 0; }
+    .wrapper { 
+      position: relative; 
+      height: 100vh; 
+      overflow: hidden; 
+      background: #f5f7fa; <!doctype html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ATC Roster</title>
+  <style>
+    :root { --crop: 16px; }            /* height of the GAS banner (adjust if needed) */
+    html, body { height: 100%; margin: 0; }
+    .wrapper { 
+      position: relative; 
+      height: 100vh; 
+      overflow: hidden; 
+      background: #f5f7fa; 
+    }
+    .appframe {
+      position: absolute; 
+      left: 0; 
+      top: calc(-1 * var(--crop));
+      width: 100%; 
+      height: calc(100% + var(--crop));
+      border: 0;
+    }
+
+    /* ✅ Fix for mobile hidden columns */
+    @media (max-width: 768px) {
+      .appframe {
+        transform: scale(0.8);   /* zoom out slightly */
+        transform-origin: top left;
+        width: 125%;             /* expand so no columns cut */
+        height: 111%;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .appframe {
+        transform: scale(0.8);   /* more zoom out for small phones */
+        width: 125%;
+        height: 125%;
+      }
+    }
+
+    @media (max-width: 600px) {
+      :root { --crop: 64px; }          /* banner can be taller on mobile */
+    }
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+    <!-- Replace YOUR_WEB_APP_URL below with your Apps Script Web App URL -->
+    <iframe class="appframe" src="https://script.google.com/macros/s/AKfycbyOcrScNI4jvDWccD8Zg02wLTVR_4j-Tehf4r_zJxSTaMR-lzhTyEp_U2Xw8__ruo8K/exec"></iframe>
+  </div>
+</body>
+</html>
+    }
+    .appframe {
+      position: absolute; 
+      left: 0; 
+      top: calc(-1 * var(--crop));
+      width: 100%; 
+      height: calc(100% + var(--crop));
+      border: 0;
+    }
+
+    /* ✅ Fix for mobile hidden columns */
+    @media (max-width: 768px) {
+      .appframe {
+        transform: scale(0.8);   /* zoom out slightly */
+        transform-origin: top left;
+        width: 125%;             /* expand so no columns cut */
+        height: 111%;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .appframe {
+        transform: scale(0.8);   /* more zoom out for small phones */
+        width: 125%;
+        height: 125%;
+      }
+    }
+
+    @media (max-width: 600px) {
+      :root { --crop: 64px; }          /* banner can be taller on mobile */
+    }
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+    <!-- Replace YOUR_WEB_APP_URL below with your Apps Script Web App URL -->
+    <iframe class="appframe" src="https://script.google.com/macros/s/AKfycbyAMcgnf0KCReG0WVBswaPK6WsaxJN_EZQc3r4_594cnYcT1aDTRfC1SEW1Wcrd7RsD/exec"></iframe>
+  </div>
+</body>
+</html>
